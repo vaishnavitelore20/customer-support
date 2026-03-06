@@ -1,0 +1,138 @@
+
+
+
+import java.util.HashMap;
+import java.util.Scanner;
+
+public class Chatbot {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        HashMap<String, String> qa = new HashMap<>();
+
+        System.out.println("Customer Support Chatbot");
+        System.out.println("Type 'exit' to end chat");
+
+        qa.put("hello","Hello! How can I help you today?");
+        qa.put("hi","Hi! Welcome to our customer support.");
+        qa.put("how are you","I am a chatbot and I am doing great!");
+        qa.put("what is your name","I am a customer service chatbot.");
+        qa.put("who created you","I was created using Java.");
+        qa.put("what services do you offer","We provide customer support and product information.");
+        qa.put("what are your working hours","Our support is available from 9 AM to 6 PM.");
+        qa.put("where is your company located","Our company is located in India.");
+        qa.put("how can i contact support","You can contact us via email or phone.");
+        qa.put("what is your email","Our email is support@example.com");
+        qa.put("what is your phone number","Our phone number is 1234567890");
+        qa.put("how can i reset my password","Click on 'Forgot Password' on the login page.");
+        qa.put("how to create an account","Click on sign up and fill your details.");
+        qa.put("how to login","Enter your email and password on login page.");
+        qa.put("i forgot my password","Use forgot password option.");
+        qa.put("how to update profile","Go to settings and update profile.");
+        qa.put("how to change password","Go to account settings and change password.");
+        qa.put("how to delete account","Contact customer support to delete account.");
+        qa.put("how to place an order","Select product and click buy now.");
+        qa.put("how to cancel an order","Go to orders and click cancel order.");
+        qa.put("how to track my order","Go to orders and click track order.");
+        qa.put("when will my order arrive","Delivery takes 3-5 days.");
+        qa.put("what payment methods are available","Credit card, debit card and UPI.");
+        qa.put("can i pay cash on delivery","Yes COD is available.");
+        qa.put("how to apply coupon","Enter coupon code during checkout.");
+        qa.put("why is my payment failing","Check card details or bank balance.");
+        qa.put("how to get refund","Refund will be processed after cancellation.");
+        qa.put("how long refund takes","Refund takes 5-7 working days.");
+        qa.put("do you offer discount","Yes discounts are available during sale.");
+        qa.put("what is return policy","Products can be returned within 7 days.");
+        qa.put("how to return a product","Go to orders and select return product.");
+        qa.put("product is damaged","Please request replacement.");
+        qa.put("can i replace my product","Yes replacement available.");
+        qa.put("how to check product availability","Search product on website.");
+        qa.put("do you deliver internationally","Currently only in India.");
+        qa.put("how to update address","Go to profile settings.");
+        qa.put("can i change delivery address","Yes before shipping.");
+        qa.put("what is shipping charge","Free for orders above 500.");
+        qa.put("why is my order delayed","Delay due to logistics issues.");
+        qa.put("do you have mobile app","Yes available on Play Store.");
+        qa.put("how to download your app","Search our app on Play Store.");
+        qa.put("is my data secure","Yes we ensure data security.");
+        qa.put("do you share customer data","No we do not share data.");
+        qa.put("what is your privacy policy","Read it on our website.");
+        qa.put("how to give feedback","Submit feedback on website.");
+        qa.put("how to complain","Register complaint through support.");
+        qa.put("where can i see offers","Visit offers section.");
+        qa.put("do you provide warranty","Yes for selected products.");
+        qa.put("how to check warranty","Check product description.");
+        qa.put("how to activate warranty","Register product after purchase.");
+        qa.put("do you sell electronics","Yes electronics available.");
+        qa.put("do you sell clothes","Yes clothing collection available.");
+        qa.put("do you sell groceries","Yes grocery items available.");
+        qa.put("what brands do you sell","Multiple popular brands.");
+        qa.put("how to search products","Use search bar.");
+        qa.put("can i save products","Add product to wishlist.");
+        qa.put("how to see wishlist","Click wishlist icon.");
+        qa.put("how to remove from wishlist","Click remove option.");
+        qa.put("how to compare products","Use compare feature.");
+        qa.put("do you have customer service","Yes 24/7 support available.");
+        qa.put("what languages do you support","English and Hindi.");
+        qa.put("can i speak with human","Yes request human support.");
+        qa.put("how to subscribe newsletter","Enter email in newsletter section.");
+        qa.put("how to unsubscribe","Click unsubscribe in email.");
+        qa.put("do you offer gift cards","Yes gift cards available.");
+        qa.put("how to redeem gift card","Enter code during checkout.");
+        qa.put("can i schedule delivery","Yes scheduled delivery available.");
+        qa.put("how to check notifications","Check notification icon.");
+        qa.put("do you provide installation","Yes for selected products.");
+        qa.put("how to book installation","Select installation option.");
+        qa.put("do you have student discount","Yes student discount available.");
+        qa.put("how to contact manager","Email manager@example.com");
+        qa.put("what is company mission","Customer satisfaction.");
+        qa.put("how old is the company","Company started in 2015.");
+        qa.put("who is ceo","Our CEO is Mr. Sharma.");
+        qa.put("do you have franchise","Yes franchise opportunities.");
+        qa.put("how to apply job","Visit careers page.");
+        qa.put("do you offer internship","Yes internships available.");
+        qa.put("how to apply internship","Send resume to hr@example.com");
+        qa.put("what is return period","Return period is 7 days.");
+        qa.put("can i exchange product","Yes exchange available.");
+        qa.put("do you provide bulk orders","Yes bulk orders available.");
+        qa.put("how to contact sales","Email sales@example.com");
+        qa.put("do you provide invoice","Yes invoice generated.");
+        qa.put("how to download invoice","Go to order history.");
+        qa.put("do you have loyalty program","Yes loyalty rewards available.");
+        qa.put("how to earn reward points","Earn points on purchase.");
+        qa.put("how to use reward points","Use during checkout.");
+        qa.put("can i change order","Only before shipping.");
+        qa.put("what if item missing","Contact support immediately.");
+        qa.put("what if wrong item delivered","Request replacement.");
+        qa.put("do you have store","Yes physical stores available.");
+        qa.put("where is store","Check store locator.");
+        qa.put("can i pickup order","Yes store pickup available.");
+        qa.put("how to check store timing","Visit store locator.");
+        qa.put("do you have live chat","Yes live chat available.");
+        qa.put("can i talk to agent","Connecting you to agent soon.");
+        qa.put("thank you","You are welcome!");
+        qa.put("bye","Goodbye! Have a nice day!");
+
+        while(true)
+        {
+            System.out.print("You: ");
+            String user = sc.nextLine().toLowerCase();
+
+            if(user.equals("exit"))
+            {
+                System.out.println("Chatbot: Goodbye!");
+                break;
+            }
+
+            if(qa.containsKey(user))
+            {
+                System.out.println("Chatbot: " + qa.get(user));
+            }
+            else
+            {
+                System.out.println("Chatbot: Sorry, I don't understand that question.");
+            }
+        }
+    }
+}
